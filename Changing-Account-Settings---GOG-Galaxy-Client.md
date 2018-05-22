@@ -5,7 +5,7 @@
     - This will bring you to the front of the 'Store' tab. View the tabs at the top.
     - This page will display new deals and packages for purchase. You can return to this page at any time by pressing the 'Store' tab button at the top.
 
-2. Notice the small circular icon with a dropdown menu arrow to the right of the 'Community' tab. This is your profile button. Hover the mouse cursor over this button and a dropdown menu will appear.\
+2. Notice the small circular icon with a dropdown menu arrow to the right of the 'Community' tab. This is your profile button. Hover the mouse cursor over this button and a dropdown menu will appear.
     - The top of the dropdown menu will include 'Activity Feed' and 'Your Profile'. The bottom will be a 'Sign Out' option.
 
 3. Click on the 'Account Management' button
